@@ -58,3 +58,28 @@
 2026-05-01 21:46:09 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
 2026-05-01 21:46:09 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?quantity=0.001&side=BUY&symbol=BTCUSDT&timestamp=1777652169082&type=MARKET&signature=4657f5f6912f9a1a6d5fd22f4085199737bf741d28b549142fcd96e63b53b06d HTTP/1.1" 401 69
 2026-05-01 21:46:09 | ERROR    | bot.orders | BinanceAPIException placing MARKET order: code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-05-01 23:21:46 | DEBUG    | bot.validators | Symbol validated: BTCUSDT
+2026-05-01 23:21:46 | DEBUG    | bot.validators | Side validated: BUY
+2026-05-01 23:21:46 | DEBUG    | bot.validators | Order type validated: MARKET
+2026-05-01 23:21:46 | DEBUG    | bot.validators | Quantity validated: 0.001
+2026-05-01 23:21:46 | DEBUG    | bot.client | Initialising Binance Futures Testnet client …
+2026-05-01 23:21:46 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): api.binance.com:443
+2026-05-01 23:21:47 | DEBUG    | urllib3.connectionpool | https://api.binance.com:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-05-01 23:21:47 | INFO     | bot.client | Binance Futures Testnet client initialised successfully.
+2026-05-01 23:21:47 | INFO     | bot.orders | Placing MARKET BUY order | symbol=BTCUSDT | qty=0.001
+2026-05-01 23:21:47 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01 23:21:48 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?quantity=0.001&side=BUY&symbol=BTCUSDT&timestamp=1777657907406&type=MARKET&signature=e69be98102f59a04e11930c80427fbcab69ed2758e43929a5b0fc7e7204e8653 HTTP/1.1" 401 69
+2026-05-01 23:21:48 | ERROR    | bot.orders | BinanceAPIException placing MARKET order: code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-05-01 23:21:57 | DEBUG    | bot.validators | Symbol validated: BTCUSDT
+2026-05-01 23:21:57 | DEBUG    | bot.validators | Side validated: SELL
+2026-05-01 23:21:57 | DEBUG    | bot.validators | Order type validated: LIMIT
+2026-05-01 23:21:57 | DEBUG    | bot.validators | Quantity validated: 0.001
+2026-05-01 23:21:57 | DEBUG    | bot.validators | Price validated: 70000.0
+2026-05-01 23:21:57 | DEBUG    | bot.client | Initialising Binance Futures Testnet client …
+2026-05-01 23:21:57 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): api.binance.com:443
+2026-05-01 23:21:58 | DEBUG    | urllib3.connectionpool | https://api.binance.com:443 "GET /api/v3/ping HTTP/1.1" 200 2
+2026-05-01 23:21:58 | INFO     | bot.client | Binance Futures Testnet client initialised successfully.
+2026-05-01 23:21:58 | INFO     | bot.orders | Placing LIMIT SELL order | symbol=BTCUSDT | qty=0.001 | price=70000.0 | tif=GTC
+2026-05-01 23:21:58 | DEBUG    | urllib3.connectionpool | Starting new HTTPS connection (1): testnet.binancefuture.com:443
+2026-05-01 23:21:59 | DEBUG    | urllib3.connectionpool | https://testnet.binancefuture.com:443 "POST /fapi/v1/order?price=70000.0&quantity=0.001&side=SELL&symbol=BTCUSDT&timeInForce=GTC&timestamp=1777657918450&type=LIMIT&signature=4a657aceb1c1c190186319334b8f0882071aa5b1900b606d968944911be08947 HTTP/1.1" 401 69
+2026-05-01 23:21:59 | ERROR    | bot.orders | BinanceAPIException placing LIMIT order: code=-2015 msg=Invalid API-key, IP, or permissions for action
